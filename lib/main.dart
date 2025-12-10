@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:personality_test_app/models/personality._model.dart';
+import 'package:personality_test_app/models/personality_model.dart';
 import 'data/questions.dart';
 import 'screens/start_screen.dart';
 import 'screens/question_screen.dart';

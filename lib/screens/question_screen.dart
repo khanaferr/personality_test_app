@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:personality_test_app/models/personality._model.dart';
+import 'package:personality_test_app/models/personality_model.dart';
 
 class QuestionScreen extends StatelessWidget {
   final Question question;
@@ -14,7 +14,7 @@ class QuestionScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.all(20.0),
+      padding: const EdgeInsets.all(20),
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
